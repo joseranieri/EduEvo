@@ -1,0 +1,1474 @@
+{
+  "1": [
+    {
+      "bloco": 1,
+      "numero": 1,
+      "codigo": "9N1.5.A",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 2,
+      "codigo": "9N2.1.C",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 1,
+      "numero": 3,
+      "codigo": "9N1.5.B",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 4,
+      "codigo": "9N2.1.A",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 5,
+      "codigo": "9N2.1.F",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 6,
+      "codigo": "9N1.5.D",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 7,
+      "codigo": "9N1.6.A",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 1,
+      "numero": 8,
+      "codigo": "9N2.1.E",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 9,
+      "codigo": "9N1.5.C",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 1,
+      "numero": 10,
+      "codigo": "9N1.6.B",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 11,
+      "codigo": "9N2.1.D",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 1,
+      "numero": 12,
+      "codigo": "9N1.5.D",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 13,
+      "codigo": "9N2.1.A",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 1,
+      "codigo": "9N2.1.B",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 2,
+      "codigo": "9N1.5.A",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 3,
+      "codigo": "9N2.1.C",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 2,
+      "numero": 4,
+      "codigo": "9N2.1.E",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 5,
+      "codigo": "9N2.1.A",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 6,
+      "codigo": "9N2.1.F",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 7,
+      "codigo": "9N1.6.A",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 8,
+      "codigo": "9N1.5.B",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 9,
+      "codigo": "9N2.1.B",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 2,
+      "numero": 10,
+      "codigo": "9N1.5.C",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 11,
+      "codigo": "9N2.1.D",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 2,
+      "numero": 12,
+      "codigo": "9N1.6.B",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 13,
+      "codigo": "9N2.1.A",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "B"
+    }
+  ],
+  "2": [
+    {
+      "bloco": 1,
+      "numero": 1,
+      "codigo": "9M2.4",
+      "descricao": "Resolver problemas que envolvam volume de prismas retos ou cilindros retos.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 2,
+      "codigo": "9N2.1",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 3,
+      "codigo": "9N1.10",
+      "descricao": "Determinar uma fração geratriz para uma dízima periódica.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 4,
+      "codigo": "9A1.1",
+      "descricao": "Resolver uma equação polinomial de 1º grau.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 1,
+      "numero": 5,
+      "codigo": "9M2.4",
+      "descricao": "Resolver problemas que envolvam volume de prismas retos ou cilindros retos.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 1,
+      "numero": 6,
+      "codigo": "9N1.6",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 1,
+      "numero": 7,
+      "codigo": "9N1.10",
+      "descricao": "Determinar uma fração geratriz para uma dízima periódica.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 8,
+      "codigo": "9A1.1",
+      "descricao": "Resolver uma equação polinomial de 1º grau.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 9,
+      "codigo": "9M2.4",
+      "descricao": "Resolver problemas que envolvam volume de prismas retos ou cilindros retos.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 10,
+      "codigo": "9N2.1",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 1,
+      "numero": 11,
+      "codigo": "9M2.4",
+      "descricao": "Resolver problemas que envolvam volume de prismas retos ou cilindros retos.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 12,
+      "codigo": "9A1.1",
+      "descricao": "Resolver uma equação polinomial de 1º grau.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 1,
+      "numero": 13,
+      "codigo": "9N1.10",
+      "descricao": "Determinar uma fração geratriz para uma dízima periódica.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 1,
+      "codigo": "9A1.1",
+      "descricao": "Resolver uma equação polinomial de 1º grau.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 2,
+      "codigo": "9N2.1",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 3,
+      "codigo": "9N1.6",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 4,
+      "codigo": "9N1.10",
+      "descricao": "Determinar uma fração geratriz para uma dízima periódica.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 5,
+      "codigo": "9A1.1",
+      "descricao": "Resolver uma equação polinomial de 1º grau.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 6,
+      "codigo": "9M2.4",
+      "descricao": "Resolver problemas que envolvam volume de prismas retos ou cilindros retos.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 7,
+      "codigo": "9A1.1",
+      "descricao": "Resolver uma equação polinomial de 1º grau.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 8,
+      "codigo": "9N1.10",
+      "descricao": "Determinar uma fração geratriz para uma dízima periódica.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 9,
+      "codigo": "9M2.4",
+      "descricao": "Resolver problemas que envolvam volume de prismas retos ou cilindros retos.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 10,
+      "codigo": "9N1.10",
+      "descricao": "Determinar uma fração geratriz para uma dízima periódica.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 2,
+      "numero": 11,
+      "codigo": "9M2.4",
+      "descricao": "Resolver problemas que envolvam volume de prismas retos ou cilindros retos.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 2,
+      "numero": 12,
+      "codigo": "9N2.1",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 13,
+      "codigo": "9A1.1",
+      "descricao": "Resolver uma equação polinomial de 1º grau.",
+      "gabarito": "C"
+    }
+  ],
+  "3": [
+    {
+      "bloco": 1,
+      "numero": 1,
+      "codigo": "9N1.5.A",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 2,
+      "codigo": "9N1.5.B",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 1,
+      "numero": 3,
+      "codigo": "9N1.6",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 1,
+      "numero": 4,
+      "codigo": "9N2.1.F",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 5,
+      "codigo": "9N1.6",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 6,
+      "codigo": "9N2.1.A",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 7,
+      "codigo": "9N2.1.B",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 8,
+      "codigo": "9A2.2",
+      "descricao": "Resolver problemas que envolvam cálculo do valor numérico de expressões algébricas.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 9,
+      "codigo": "9A1.3",
+      "descricao": "Identificar uma representação algébrica para o padrão ou a regularidade de uma sequência de números racionais ou representar algebricamente o padrão ou a regularidade de uma sequência de números racionais.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 1,
+      "numero": 10,
+      "codigo": "9N2.1.C",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 1,
+      "numero": 11,
+      "codigo": "9A2.2",
+      "descricao": "Resolver problemas que envolvam cálculo do valor numérico de expressões algébricas.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 12,
+      "codigo": "9A2.2",
+      "descricao": "Resolver problemas que envolvam cálculo do valor numérico de expressões algébricas.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 13,
+      "codigo": "9A1.3",
+      "descricao": "Identificar uma representação algébrica para o padrão ou a regularidade de uma sequência de números racionais ou representar algebricamente o padrão ou a regularidade de uma sequência de números racionais.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 1,
+      "codigo": "9A1.3",
+      "descricao": "Identificar uma representação algébrica para o padrão ou a regularidade de uma sequência de números racionais ou representar algebricamente o padrão ou a regularidade de uma sequência de números racionais.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 2,
+      "codigo": "9N2.1.F",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 3,
+      "codigo": "9N2.1.A",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 4,
+      "codigo": "9N2.1.B",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 5,
+      "codigo": "9A2.2",
+      "descricao": "Resolver problemas que envolvam cálculo do valor numérico de expressões algébricas.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 6,
+      "codigo": "9A1.3",
+      "descricao": "Identificar uma representação algébrica para o padrão ou a regularidade de uma sequência de números racionais ou representar algebricamente o padrão ou a regularidade de uma sequência de números racionais.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 2,
+      "numero": 7,
+      "codigo": "9N1.6",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 2,
+      "numero": 8,
+      "codigo": "9N1.6",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 9,
+      "codigo": "9A2.2",
+      "descricao": "Resolver problemas que envolvam cálculo do valor numérico de expressões algébricas.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 10,
+      "codigo": "9N1.5.A",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 11,
+      "codigo": "9N2.1.D",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 12,
+      "codigo": "9A2.2",
+      "descricao": "Resolver problemas que envolvam cálculo do valor numérico de expressões algébricas.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 13,
+      "codigo": "9N1.5.B",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais.",
+      "gabarito": "D"
+    }
+  ],
+  "4": [
+    {
+      "bloco": 3,
+      "numero": 27,
+      "codigo": "9N1.9",
+      "descricao": "Converter uma representação de um número racional positivo para outra representação.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 3,
+      "numero": 28,
+      "codigo": "9N2.2",
+      "descricao": "Resolver problemas de contagem cuja resolução envolva a aplicação do princípio multiplicativo.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 3,
+      "numero": 29,
+      "codigo": "9E2.4",
+      "descricao": "Resolver problemas que envolvam a probabilidade de ocorrência de um resultado em eventos aleatórios equiprováveis independentes ou dependentes.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 3,
+      "numero": 30,
+      "codigo": "9M2.3",
+      "descricao": "Resolver problemas que envolvam área de figuras planas.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 31,
+      "codigo": "9N1.6.A",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais (números fracionários).",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 3,
+      "numero": 32,
+      "codigo": "9G1.5.C",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinação da medida de um ângulo interno ou externo).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 33,
+      "codigo": "9N1.6.B",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais (números decimais).",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 3,
+      "numero": 34,
+      "codigo": "9A1.3",
+      "descricao": "Identificar uma representação algébrica para o padrão ou a regularidade de uma sequência de números racionais ou representar algebricamente o padrão ou a regularidade de uma sequência de números racionais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 3,
+      "numero": 35,
+      "codigo": "9G1.5.A",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinação da medida de um ângulo interno ou externo).",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 3,
+      "numero": 36,
+      "codigo": "9G1.5.C",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinação da medida de um ângulo interno ou externo).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 37,
+      "codigo": "9A2.2",
+      "descricao": "Resolver problemas que envolvam cálculo do valor numérico de expressões algébricas.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 38,
+      "codigo": "9N1.6.C",
+      "descricao": "Calcular o resultado de potenciação (expoente negativo) envolvendo números reais.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 3,
+      "numero": 39,
+      "codigo": "9G1.5.B",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinação da medida de um ângulo interno ou externo).",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 40,
+      "codigo": "9N1.9",
+      "descricao": "Converter uma representação de um número racional positivo para outra representação.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 41,
+      "codigo": "9N2.2",
+      "descricao": "Resolver problemas de contagem cuja resolução envolva a aplicação do princípio multiplicativo.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 42,
+      "codigo": "9N1.6.A",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais (números fracionários).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 43,
+      "codigo": "9A1.3",
+      "descricao": "Identificar uma representação algébrica para o padrão ou a regularidade de uma sequência de números racionais ou representar algebricamente o padrão ou a regularidade de uma sequência de números racionais.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 4,
+      "numero": 44,
+      "codigo": "9G1.5.C",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinação da medida de um ângulo interno ou externo).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 45,
+      "codigo": "9N1.6.B",
+      "descricao": "Calcular o resultado de potenciação ou radiciação envolvendo números reais (números decimais).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 46,
+      "codigo": "9A2.2",
+      "descricao": "Resolver problemas que envolvam cálculo do valor numérico de expressões algébricas.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 47,
+      "codigo": "9N1.6.C",
+      "descricao": "Calcular o resultado de potenciação (expoente negativo) envolvendo números reais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 48,
+      "codigo": "9G1.5.B",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinação da medida de um ângulo interno ou externo).",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 4,
+      "numero": 49,
+      "codigo": "9M2.3",
+      "descricao": "Resolver problemas que envolvam área de figuras planas.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 50,
+      "codigo": "9M2.3",
+      "descricao": "Resolver problemas que envolvam área de figuras planas.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 51,
+      "codigo": "9G1.5.A",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinação da medida de um ângulo interno ou externo).",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 4,
+      "numero": 52,
+      "codigo": "9E2.4",
+      "descricao": "Resolver problemas que envolvam a probabilidade de ocorrência de um resultado em eventos aleatórios equiprováveis independentes ou dependentes.",
+      "gabarito": "A"
+    }
+  ],
+  "5": [
+    {
+      "bloco": 1,
+      "numero": 1,
+      "codigo": "9N2.3.B",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 2,
+      "codigo": "9G1.5.C",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinar medida de um ângulo interno ou externo).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 3,
+      "codigo": "9G1.5.A",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinar medida de um ângulo interno ou externo).",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 4,
+      "codigo": "9N2.3.D",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 5,
+      "codigo": "9A2.1.A",
+      "descricao": "Resolver problemas que envolvam variação de proporcionalidade direta ou inversa entre duas ou mais grandezas, inclusive escalas, divisões proporcionais e taxa de variação.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 1,
+      "numero": 6,
+      "codigo": "9M2.3",
+      "descricao": "Resolver problemas que envolvam área de figuras planas.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 7,
+      "codigo": "9G1.5.B",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinar medida de um ângulo interno ou externo).",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 1,
+      "numero": 8,
+      "codigo": "9G1.5.C",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinar medida de um ângulo interno ou externo).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 9,
+      "codigo": "9N2.3.B",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 10,
+      "codigo": "9A2.1.B",
+      "descricao": "Resolver problemas que envolvam variação de proporcionalidade direta ou inversa entre duas ou mais grandezas, inclusive escalas, divisões proporcionais e taxa de variação.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 11,
+      "codigo": "9M2.3",
+      "descricao": "Resolver problemas que envolvam área de figuras planas.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 1,
+      "numero": 12,
+      "codigo": "9E2.4",
+      "descricao": "Resolver problemas que envolvam a probabilidade de ocorrência de um resultado em eventos aleatórios equiprováveis independentes ou dependentes.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 13,
+      "codigo": "9A1.5",
+      "descricao": "Associar uma equação polinomial de 1º grau com duas variáveis a uma reta no plano cartesiano.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 14,
+      "codigo": "9G1.5.A",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinar medida de um ângulo interno ou externo).",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 15,
+      "codigo": "9N2.3.B",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 16,
+      "codigo": "9N2.3.D",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 17,
+      "codigo": "9E2.4",
+      "descricao": "Resolver problemas que envolvam a probabilidade de ocorrência de um resultado em eventos aleatórios equiprováveis independentes ou dependentes.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 18,
+      "codigo": "9A2.1.A",
+      "descricao": "Resolver problemas que envolvam variação de proporcionalidade direta ou inversa entre duas ou mais grandezas, inclusive escalas, divisões proporcionais e taxa de variação.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 19,
+      "codigo": "9N2.3.C",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 2,
+      "numero": 20,
+      "codigo": "9A1.5",
+      "descricao": "Associar uma equação polinomial de 1º grau com duas variáveis a uma reta no plano cartesiano.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 21,
+      "codigo": "9A1.5",
+      "descricao": "Associar uma equação polinomial de 1º grau com duas variáveis a uma reta no plano cartesiano.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 2,
+      "numero": 22,
+      "codigo": "9N2.3.B",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 23,
+      "codigo": "9A2.1.B",
+      "descricao": "Resolver problemas que envolvam variação de proporcionalidade direta ou inversa entre duas ou mais grandezas, inclusive escalas, divisões proporcionais e taxa de variação.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 24,
+      "codigo": "9N2.3.C",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 25,
+      "codigo": "9G1.5.B",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinar medida de um ângulo interno ou externo).",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 26,
+      "codigo": "9A1.5",
+      "descricao": "Associar uma equação polinomial de 1º grau com duas variáveis a uma reta no plano cartesiano.",
+      "gabarito": "B"
+    }
+  ],
+  "6": [
+    {
+      "bloco": 3,
+      "numero": 27,
+      "codigo": "9E1.5",
+      "descricao": "Calcular os valores de medidas de tendência central de uma pesquisa estatística (média aritmética simples, moda ou mediana).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 28,
+      "codigo": "9N1.9",
+      "descricao": "Converter uma representação de um número racional positivo para outra representação.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 3,
+      "numero": 29,
+      "codigo": "9M2.3",
+      "descricao": "Resolver problemas que envolvam área de figuras planas.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 30,
+      "codigo": "9E1.5",
+      "descricao": "Calcular os valores de medidas de tendência central de uma pesquisa estatística (média aritmética simples, moda ou mediana).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 31,
+      "codigo": "9A1.2.A",
+      "descricao": "Inferir uma equação, inequação polinomial de 1º grau ou um sistema de equações de 1º grau com duas incógnitas que modela um problema.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 3,
+      "numero": 32,
+      "codigo": "9G1.1",
+      "descricao": "Identificar, no plano cartesiano, figuras obtidas por uma ou mais transformações geométricas (reflexão, translação, rotação).",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 3,
+      "numero": 33,
+      "codigo": "9G1.5.B",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinação da medida de um ângulo interno ou externo).",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 3,
+      "numero": 34,
+      "codigo": "9A1.2.B",
+      "descricao": "Inferir uma equação, inequação polinomial de 1º grau ou um sistema de equações de 1º grau com duas incógnitas que modela um problema.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 3,
+      "numero": 35,
+      "codigo": "9A.2.3",
+      "descricao": "Resolver problemas que possam ser representados por sistema de equações de 1º grau com duas incógnitas.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 3,
+      "numero": 36,
+      "codigo": "9E1.1",
+      "descricao": "Identificar os indivíduos (universo ou população-alvo da pesquisa), as variáveis e os tipos de variáveis (quantitativas ou categóricas) em um conjunto de dados.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 3,
+      "numero": 37,
+      "codigo": "9E1.1",
+      "descricao": "Identificar os indivíduos (universo ou população-alvo da pesquisa), as variáveis e os tipos de variáveis (quantitativas ou categóricas) em um conjunto de dados.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 38,
+      "codigo": "9E1.5",
+      "descricao": "Calcular os valores de medidas de tendência central de uma pesquisa estatística (média aritmética simples, moda ou mediana).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 39,
+      "codigo": "9G1.1",
+      "descricao": "Identificar, no plano cartesiano, figuras obtidas por uma ou mais transformações geométricas (reflexão, translação, rotação).",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 40,
+      "codigo": "9G1.5.B",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinação da medida de um ângulo interno ou externo).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 41,
+      "codigo": "9A.2.3",
+      "descricao": "Resolver problemas que possam ser representados por sistema de equações de 1º grau com duas incógnitas.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 42,
+      "codigo": "9A1.2.A",
+      "descricao": "Inferir uma equação, inequação polinomial de 1º grau ou um sistema de equações de 1º grau com duas incógnitas que modela um problema.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 43,
+      "codigo": "9G1.5.B",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinação da medida de um ângulo interno ou externo).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 44,
+      "codigo": "9E1.1",
+      "descricao": "Identificar os indivíduos (universo ou população-alvo da pesquisa), as variáveis e os tipos de variáveis (quantitativas ou categóricas) em um conjunto de dados.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 4,
+      "numero": 45,
+      "codigo": "9G1.5.B",
+      "descricao": "Identificar propriedades e relações existentes entre os elementos de um triângulo (condição de existência, relações de ordem entre as medidas dos lados e as medidas dos ângulos internos, soma dos ângulos internos, determinação da medida de um ângulo interno ou externo).",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 46,
+      "codigo": "9E1.5",
+      "descricao": "Calcular os valores de medidas de tendência central de uma pesquisa estatística (média aritmética simples, moda ou mediana).",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 47,
+      "codigo": "9G1.1",
+      "descricao": "Identificar, no plano cartesiano, figuras obtidas por uma ou mais transformações geométricas (reflexão, translação, rotação).",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 48,
+      "codigo": "9N1.9",
+      "descricao": "Converter uma representação de um número racional positivo para outra representação.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 4,
+      "numero": 49,
+      "codigo": "9A1.2.B",
+      "descricao": "Inferir uma equação, inequação polinomial de 1º grau ou um sistema de equações de 1º grau com duas incógnitas que modela um problema.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 4,
+      "numero": 50,
+      "codigo": "9A.2.3",
+      "descricao": "Resolver problemas que possam ser representados por sistema de equações de 1º grau com duas incógnitas.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 4,
+      "numero": 51,
+      "codigo": "9M2.3",
+      "descricao": "Resolver problemas que envolvam área de figuras planas.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 52,
+      "codigo": "9G1.1",
+      "descricao": "Identificar, no plano cartesiano, figuras obtidas por uma ou mais transformações geométricas (reflexão, translação, rotação).",
+      "gabarito": "D"
+    }
+  ],
+  "7": [
+    {
+      "bloco": 1,
+      "numero": 1,
+      "codigo": "9N2.1",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica. (Fração e decimal)",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 2,
+      "codigo": "9M2.4",
+      "descricao": "Resolver problemas que envolvam volume de prismas retos ou cilindros retos.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 3,
+      "codigo": "9N1.5",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais. (Fração e decimal)",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 4,
+      "codigo": "9N2.3.B",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 5,
+      "codigo": "9A1.4",
+      "descricao": "Identificar representações algébricas equivalentes.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 1,
+      "numero": 6,
+      "codigo": "9E1.5",
+      "descricao": "Calcular os valores de medidas de tendência central de uma pesquisa estatística (média aritmética simples, moda ou mediana).",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 7,
+      "codigo": "9N2.1",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica. (Fração e decimal)",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 8,
+      "codigo": "9N2.3.D",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 9,
+      "codigo": "9M2.4",
+      "descricao": "Resolver problemas que envolvam volume de prismas retos ou cilindros retos.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 1,
+      "numero": 10,
+      "codigo": "9N2.1",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica. (Fração e decimal)",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 1,
+      "numero": 11,
+      "codigo": "9N1.5",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais. (Fração e decimal)",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 1,
+      "numero": 12,
+      "codigo": "9N2.3.C",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 1,
+      "numero": 13,
+      "codigo": "9E1.1",
+      "descricao": "Identificar os indivíduos (universo ou população-alvo da pesquisa),as variáveis e os tipos de variáveis (quantitativas ou categóricas) em um conjunto de dados.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 14,
+      "codigo": "9A2.1.C",
+      "descricao": "Resolver problemas que envolvam variação de proporcionalidade direta ou inversa entre duas ou mais grandezas, inclusive escalas, divisões proporcionais e taxa de variação.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 15,
+      "codigo": "9N2.3.D",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 16,
+      "codigo": "9N1.5",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais. (Fração e decimal)",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 2,
+      "numero": 17,
+      "codigo": "9N2.1",
+      "descricao": "Resolver problemas de adição, subtração, multiplicação, divisão, potenciação ou radiciação envolvendo números reais, inclusive notação científica. (Fração e decimal)",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 18,
+      "codigo": "9M2.4",
+      "descricao": "Resolver problemas que envolvam volume de prismas retos ou cilindros retos.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 19,
+      "codigo": "9A2.1.C",
+      "descricao": "Resolver problemas que envolvam variação de proporcionalidade direta ou inversa entre duas ou mais grandezas, inclusive escalas, divisões proporcionais e taxa de variação.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 20,
+      "codigo": "9N1.5",
+      "descricao": "Calcular o resultado de adições, subtrações, multiplicações ou divisões envolvendo números reais. (Fração e decimal)",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 2,
+      "numero": 21,
+      "codigo": "9N2.3.B",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 22,
+      "codigo": "9A1.4",
+      "descricao": "Identificar representações algébricas equivalentes.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 23,
+      "codigo": "9E1.1",
+      "descricao": "Identificar os indivíduos (universo ou população-alvo da pesquisa),as variáveis e os tipos de variáveis (quantitativas ou categóricas) em um conjunto de dados.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 2,
+      "numero": 24,
+      "codigo": "9A2.1.C",
+      "descricao": "Resolver problemas que envolvam variação de proporcionalidade direta ou inversa entre duas ou mais grandezas, inclusive escalas, divisões proporcionais e taxa de variação.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 2,
+      "numero": 25,
+      "codigo": "9E1.5",
+      "descricao": "Calcular os valores de medidas de tendência central de uma pesquisa estatística (média aritmética simples, moda ou mediana).",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 2,
+      "numero": 26,
+      "codigo": "9N2.3.C",
+      "descricao": "Resolver problemas que envolvam porcentagens, incluindo os que lidam com acréscimos e decréscimos simples, aplicação de percentuais sucessivos e a determinação das taxas percentuais.",
+      "gabarito": "B"
+    }
+  ],
+  "8": [
+    {
+      "bloco": 3,
+      "numero": 27,
+      "codigo": "9N1.11.A",
+      "descricao": "Identificar um número natural como primo, composto, \"múltiplo/fator de\" ou “divisor de\" ou identificar a decomposição de um número natural em fatores primos ou relacionar as propriedades aritméticas (primo, composto, \"múltiplo/fator de\" ou “divisor de\") de um número natural à sua decomposição em fatores primos.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 28,
+      "codigo": "9N1.11.A",
+      "descricao": "Identificar um número natural como primo, composto, \"múltiplo/fator de\" ou “divisor de\" ou identificar a decomposição de um número natural em fatores primos ou relacionar as propriedades aritméticas (primo, composto, \"múltiplo/fator de\" ou “divisor de\") de um número natural à sua decomposição em fatores primos.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 29,
+      "codigo": "9N1.11.B",
+      "descricao": "Identificar um número natural como primo, composto, \"múltiplo/fator de\" ou “divisor de\" ou identificar a decomposição de um número natural em fatores primos ou relacionar as propriedades aritméticas (primo, composto, \"múltiplo/fator de\" ou “divisor de\") de um número natural à sua decomposição em fatores primos.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 3,
+      "numero": 30,
+      "codigo": "9N1.11.B",
+      "descricao": "Identificar um número natural como primo, composto, \"múltiplo/fator de\" ou “divisor de\" ou identificar a decomposição de um número natural em fatores primos ou relacionar as propriedades aritméticas (primo, composto, \"múltiplo/fator de\" ou “divisor de\") de um número natural à sua decomposição em fatores primos.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 3,
+      "numero": 31,
+      "codigo": "9N1.11.B",
+      "descricao": "Identificar um número natural como primo, composto, \"múltiplo/fator de\" ou “divisor de\" ou identificar a decomposição de um número natural em fatores primos ou relacionar as propriedades aritméticas (primo, composto, \"múltiplo/fator de\" ou “divisor de\") de um número natural à sua decomposição em fatores primos.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 3,
+      "numero": 32,
+      "codigo": "9N1.11.C",
+      "descricao": "Identificar um número natural como primo, composto, \"múltiplo/fator de\" ou “divisor de\" ou Identificar a decomposição de um número natural em fatores primos ou relacionar as propriedades aritméticas (primo, composto, \"múltiplo/fator de\" ou “divisor de\") de um número natural à sua decomposição em fatores primos.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 3,
+      "numero": 33,
+      "codigo": "9N1.11.C",
+      "descricao": "Identificar um número natural como primo, composto, \"múltiplo/fator de\" ou “divisor de\" ou Identificar a decomposição de um número natural em fatores primos ou relacionar as propriedades aritméticas (primo, composto, \"múltiplo/fator de\" ou “divisor de\") de um número natural à sua decomposição em fatores primos.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 34,
+      "codigo": "9N1.11.C",
+      "descricao": "Identificar um número natural como primo, composto, \"múltiplo/fator de\" ou “divisor de\" ou Identificar a decomposição de um número natural em fatores primos ou relacionar as propriedades aritméticas (primo, composto, \"múltiplo/fator de\" ou “divisor de\") de um número natural à sua decomposição em fatores primos.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 35,
+      "codigo": "9N1.11.D",
+      "descricao": "Identificar um número natural como primo, composto, \"múltiplo/fator de\" ou “divisor de\" ou Identificar a decomposição de um número natural em fatores primos ou relacionar as propriedades aritméticas (primo, composto, \"múltiplo/fator de\" ou “divisor de\") de um número natural à sua decomposição em fatores primos.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 3,
+      "numero": 36,
+      "codigo": "9N1.11.D",
+      "descricao": "Identificar um número natural como primo, composto, \"múltiplo/fator de\" ou “divisor de\" ou Identificar a decomposição de um número natural em fatores primos ou relacionar as propriedades aritméticas (primo, composto, \"múltiplo/fator de\" ou “divisor de\") de um número natural à sua decomposição em fatores primos.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 3,
+      "numero": 37,
+      "codigo": "9G1.4",
+      "descricao": "Classificar polígonos em regulares e não regulares.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 3,
+      "numero": 38,
+      "codigo": "9G1.4",
+      "descricao": "Classificar polígonos em regulares e não regulares.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 3,
+      "numero": 39,
+      "codigo": "9G1.4",
+      "descricao": "Classificar polígonos em regulares e não regulares.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 4,
+      "numero": 40,
+      "codigo": "9M2.3",
+      "descricao": "Resolver problemas que envolvam área de figuras planas. (Círculo)",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 4,
+      "numero": 41,
+      "codigo": "9M2.3",
+      "descricao": "Resolver problemas que envolvam área de figuras planas. (Círculo)",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 4,
+      "numero": 42,
+      "codigo": "9M2.3",
+      "descricao": "Resolver problemas que envolvam área de figuras planas. (Círculo)",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 43,
+      "codigo": "9M2.3",
+      "descricao": "Resolver problemas que envolvam área de figuras planas. (Círculo)",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 44,
+      "codigo": "9M2.1",
+      "descricao": "Resolver problemas que envolvam medidas de grandezas (comprimento, massa, tempo, temperatura, capacidade ou volume) em que haja conversões entre unidades mais usuais.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 45,
+      "codigo": "9M2.1",
+      "descricao": "Resolver problemas que envolvam medidas de grandezas (comprimento, massa, tempo, temperatura, capacidade ou volume) em que haja conversões entre unidades mais usuais.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 46,
+      "codigo": "9A1.4",
+      "descricao": "Identificar representações algébricas equivalentes.",
+      "gabarito": "D"
+    },
+    {
+      "bloco": 4,
+      "numero": 47,
+      "codigo": "9A1.4",
+      "descricao": "Identificar representações algébricas equivalentes.",
+      "gabarito": "B"
+    },
+    {
+      "bloco": 4,
+      "numero": 48,
+      "codigo": "9A1.4",
+      "descricao": "Identificar representações algébricas equivalentes.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 49,
+      "codigo": "9A1.4",
+      "descricao": "Identificar representações algébricas equivalentes.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 4,
+      "numero": 50,
+      "codigo": "9A1.2",
+      "descricao": "Inferir uma equação, inequação polinomial de 1º grau ou um sistema de equações de 1º grau com duas incógnitas que modela um problema.",
+      "gabarito": "A"
+    },
+    {
+      "bloco": 4,
+      "numero": 51,
+      "codigo": "9A1.2",
+      "descricao": "Inferir uma equação, inequação polinomial de 1º grau ou um sistema de equações de 1º grau com duas incógnitas que modela um problema.",
+      "gabarito": "C"
+    },
+    {
+      "bloco": 4,
+      "numero": 52,
+      "codigo": "9A1.2",
+      "descricao": "Inferir uma equação, inequação polinomial de 1º grau ou um sistema de equações de 1º grau com duas incógnitas que modela um problema.",
+      "gabarito": "A"
+    }
+  ]
+}

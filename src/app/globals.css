@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root { color-scheme: light; --ink:#182a29; --muted:#536a67; --edge:#dce8e5; --green:#087763; --pale:#edf7f4; }
+body { margin:0; background:#f5f8f7; color:var(--ink); font-family:Inter,"Segoe UI",sans-serif; }
+h1,h2,h3 { font-weight:750; letter-spacing:-.025em; }
+h1 { font-size:clamp(1.9rem,4vw,2.6rem); line-height:1.12; }
+h2 { font-size:1.3rem; }
+h3 { font-size:1.05rem; }
+a,button,input,select,textarea { outline-offset:3px; }
+button { cursor:pointer; }
+button:disabled { opacity:.55; cursor:wait; }
+.panel { background:#fff; border:1px solid var(--edge); border-radius:16px; padding:1.25rem; min-width:0; }
+.muted { color:var(--muted); }
+.button { display:inline-flex; align-items:center; justify-content:center; gap:.5rem; background:var(--green); color:white; border:1px solid transparent; font-weight:650; padding:.62rem .95rem; border-radius:9px; font-size:.9rem; }
+.button:hover { background:#075d4f; }
+.button.secondary { background:white; color:#155e51; border-color:var(--edge); }
+.button.secondary:hover { background:var(--pale); }
+.field { display:grid; gap:.35rem; font-size:.85rem; font-weight:650; min-width:0; }
+.field input,.field select,.field textarea { width:100%; border:1px solid #cbdcda; background:white; border-radius:8px; padding:.6rem .7rem; font-weight:400; min-height:2.65rem; }
+.alert { background:#fff1e9; color:#783717; border-radius:9px; padding:.75rem; }
+.table-wrap { overflow:auto; }
+table { width:100%; border-collapse:collapse; text-align:left; font-size:.88rem; }
+th,td { padding:.7rem .8rem; border-bottom:1px solid var(--edge); vertical-align:top; }
+th { white-space:nowrap; color:#38635d; background:#f2f8f6; }
+tbody tr:last-child td { border-bottom:0; }
+.sidebar { background:#102f2d; color:#e3f2ee; }
+.sidebar a:hover, .sidebar a[aria-current="page"] { background:#24534e; }
+.kicker { font-size:.72rem; font-weight:750; letter-spacing:.12em; text-transform:uppercase; }
+.metric { font-size:clamp(1.3rem,2.6vw,2rem); font-weight:780; letter-spacing:-.04em; }
+@media print { .sidebar,.noprint { display:none!important; } .shell { display:block!important; } .panel { break-inside:avoid; } }
+

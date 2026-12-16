@@ -1,54 +1,26 @@
-﻿# Arquitetura proposta
+# Arquitetura do EduEvo
 
-## Organização dos arquivos
+| Local | Responsabilidade |
+| --- | --- |
+| `src/app/login` e `src/app/(painel)` | Login, painel, importação, histórico, evolução, matriz e administração |
+| `src/app/api` | Entrada do CSV e exportação autenticada |
+| `src/components` | Campos, tabelas, navegação, filtros e gráficos |
+| `src/modules/importacao` | Leitura com PapaParse e validação com Zod |
+| `src/modules/matematica` | Catálogo de descritores e mapeamento por edição |
+| `src/modules/indicadores` | Estatística, agregações e faixas |
+| `src/modules/relatorios` | Geração de PDF, CSV, JSON e Excel |
+| `src/server` | Sessões, autorização, transações, consultas Drizzle e migrações |
+| `db/migrations` | Esquema SQLite e alterações versionadas |
+| `tests/integration` | Regras de importação, estatística e integridade |
 
-As pastas de domínio já existem. Os arquivos TypeScript abaixo são os próximos arquivos recomendados para a implementação.
+## Armazenamento e acesso
 
-~~~text
-src/
-  app/
-    layout.tsx                 layout e estilos globais
-    globals.css                Tailwind e tema
-    login/page.tsx             autenticação
-    (painel)/
-      layout.tsx               navegação e sessão
-      page.tsx                 visão geral e filtros
-      importar/page.tsx        prévia, validação e confirmação
-      historico/page.tsx       cargas por ano e escola
-      edicoes/[id]/page.tsx    habilidades, turmas e qualidade
-      evolucao/page.tsx        séries anuais e individuais
-    api/relatorios/route.ts    download autorizado
-  components/                  tabelas, filtros e gráficos acessíveis
-  modules/
-    importacao/csv.ts          leitura e normalização
-    importacao/validar.ts      inconsistências por linha e coluna
-    matematica/matriz.ts       vínculo de questão à habilidade
-    indicadores/calcular.ts    estatísticas, agrupamentos e faixas
-    indicadores/evolucao.ts    séries e variação em pontos percentuais
-    relatorios/exportar.ts     PDF, CSV e JSON
-  server/
-    sessao.ts                  identidade e acesso por escola
-    banco.ts                   conexão e migrações SQLite
-    edicoes.ts                 consultas e gravação transacional
-    importar.ts                ação de servidor para confirmar carga
-db/migrations/                 SQL versionado
-data/                          banco local, fora do Git
-examples/                      dados sintéticos
-tests/integration/             importação, histórico e isolamento por escola
-~~~
+O SQLite usa o driver do Node, o modo WAL e chaves estrangeiras. Cada edição conserva sua escola, série, ano, matriz e participações históricas. Turmas e anos aparecem a partir das cargas. A disciplina e a etapa são fixas nesta versão para Matemática no ensino fundamental. A gravação das notas ocorre em uma transação e o CSV bruto não é preservado.
 
-## Limites da aplicação
+Usuários escolares só acessam a escola cadastrada. Administradores podem consultar todas as escolas. Consultas individuais e de coorte exigem permissão explícita. Uma coorte contém as referências presentes em uma edição de origem. As referências devem ser estáveis e únicas na rede para cruzar transferências. As senhas usam scrypt com sal aleatório. Sessões expiram em oito horas e são revogadas ao desativar a conta ou mudar a senha.
 
-Usar TypeScript estrito. As páginas consultam o servidor por meio de Server Components. Reservar Client Components para interações como filtros e gráficos. Manter os cálculos em funções puras, compartilhadas pelo painel e pelos relatórios. Oferecer uma tabela equivalente a cada gráfico.
+## Operação
 
-Executar SQLite no runtime Node.js em uma instância com disco persistente. Usar um caminho configurável para o banco, fora de public, e habilitar chaves estrangeiras em cada conexão. Aplicar migrações em ordem uma única vez. Planejar backup e teste de restauração antes de receber dados reais.
+O banco precisa de disco persistente e deve ficar fora de `public`. Para backup local, pare o aplicativo, copie o arquivo SQLite e seus arquivos auxiliares WAL e SHM caso existam. Faça um teste de restauração em um caminho separado com `EDUEVO_DB`. Em uma instalação HTTPS, configure `EDUEVO_HTTPS=1` para marcar o cookie como seguro.
 
-A migração inicial cobre o domínio pedagógico. A autenticação e os vínculos de acesso por escola ainda precisam de implementação. Validar sessão e permissão em cada consulta, ação e download. Restringir a série individual a usuários autorizados. Exportar agregados por padrão e excluir referências individuais dos relatórios gerais. Não manter CSV bruto em disco.
-
-## Ordem de entrega e testes
-
-1. Inicializar Next.js, TypeScript e Tailwind na raiz, preservando a estrutura existente. Configurar sessão, autorização e SQLite. Testar bloqueio de acesso entre escolas.
-2. Implementar leitura, prévia e confirmação. Testar arquivo vazio, colunas repetidas, nota inválida, duplicidade e reversão da transação.
-3. Implementar indicadores e painel. Conferir os [resultados de referência](regras.md), os limites de 50% e 70%, a ausência de dados e o caso sem habilidades mapeadas.
-4. Reabrir edições pelo histórico e comparar duas provas com questões em ordem diferente. Verificar que a série individual acompanha a referência mesmo após troca de turma.
-5. Gerar PDF, CSV e JSON com os mesmos filtros e totais do painel. Verificar que o relatório geral não expõe dados individuais.
+O painel permite até 5 MB por CSV e 20 mil registros por carga. Os relatórios usam os filtros ativos. O aproveitamento geral é a média simples das edições com dados no recorte. Na evolução agregada, a variação é calculada dentro da mesma escola, série e ano letivo. A evolução individual e a coorte usam referências persistentes entre edições.

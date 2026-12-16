@@ -1,0 +1,5 @@
+{
+  "q01": { "habilidade": "MAT-01", "unidade": "Números", "descricao": "Comparar frações", "maximo": 1 },
+  "q02": { "habilidade": "MAT-02", "unidade": "Geometria", "descricao": "Identificar triângulos", "maximo": 10 },
+  "q03": { "habilidade": "MAT-01", "unidade": "Números", "descricao": "Comparar frações", "maximo": 100 }
+}
