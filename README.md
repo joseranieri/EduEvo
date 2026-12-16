@@ -1,45 +1,67 @@
-# EduEvo
+<div align="center">
+  <img src="public/eduevo.svg" width="78" height="78" alt="Marca do EduEvo">
+  <h1>EduEvo</h1>
+  <p>Acompanhamento da aprendizagem em Matemática para equipes pedagógicas</p>
+  <p><strong>v1.0.0</strong> · Next.js · TypeScript · Tailwind CSS · SQLite</p>
+</div>
 
-Aplicação local de acompanhamento da aprendizagem em Matemática para equipes pedagógicas. O painel reúne notas por questão, habilidades do SAEB, unidades temáticas, comparações entre turmas e séries de evolução.
+O EduEvo reúne resultados de avaliações, mostra onde as turmas precisam de apoio e permite acompanhar a evolução ao longo do ano letivo. A aplicação roda no navegador e mantém a base SQLite no computador em que o servidor é executado.
 
-O projeto usa Next.js com App Router, TypeScript estrito, Tailwind CSS e SQLite com Drizzle ORM.
+| Você quer… | Abra… |
+| --- | --- |
+| Conferir e registrar um CSV | **Importar notas** |
+| Comparar turmas, níveis de desempenho e cobertura | **Visão geral** |
+| Ver a evolução dos macro-eixos e das habilidades recorrentes | **Evolução** |
+| Consultar os descritores dos oito simulados do 8º ano | **Matriz SAEB** |
+| Reabrir uma avaliação ou exportar resultados | **Histórico** ou o botão de exportação no painel |
 
-## Executar no Windows
+## Comece em três passos
 
-Use Node.js 22 LTS a partir de 22.16 ou Node.js 24 LTS. Para instalar as dependências e preparar a configuração, execute na raiz:
+1. **Instale as dependências.** Use Node.js 22 LTS a partir da versão 22.16 ou Node.js 24 LTS. Abra o PowerShell na raiz do projeto.
 
-~~~powershell
-npm.cmd ci
-Copy-Item .env.example .env.local
-~~~
+   ~~~powershell
+   npm.cmd ci
+   if (-not (Test-Path .env.local)) { Copy-Item .env.example .env.local }
+   ~~~
 
-Em `.env.local`, preencha `EDUEVO_PASSWORD` com uma senha exclusiva de pelo menos 10 caracteres. O usuário inicial é `admin` e pode ser definido em `EDUEVO_ADMIN`. A primeira visita à tela de login cria a conta e aplica as migrações ao banco local. Depois que a conta for criada, a senha pode ser removida da configuração e alterada no painel. A criação inicial usa a configuração uma única vez.
+2. **Configure o acesso.** Defina `EDUEVO_PASSWORD` em `.env.local` com uma senha exclusiva de pelo menos 10 caracteres. O usuário inicial é `admin`, configurável em `EDUEVO_ADMIN`.
 
-~~~powershell
-npm.cmd run dev
-~~~
+3. **Inicie o servidor.** Execute `npm.cmd run dev` e abra [127.0.0.1:3000](http://127.0.0.1:3000). Na primeira visita ao login, o EduEvo aplica as migrações e prepara a conta inicial.
 
-Acesse http://127.0.0.1:3000. Para rodar a compilação de produção localmente, execute `npm.cmd run build` e `npm.cmd start`. Os comandos de verificação são `npm.cmd test` e `npm.cmd run lint`.
+Para executar a compilação local de produção, use `npm.cmd run build` e depois `npm.cmd start`. O [guia de operação](docs/operacao.md) explica como usar o Node local, atualizar e restaurar o banco.
 
-Se o Node.js do terminal for incompatível, os comandos do EduEvo usam a instalação local em `data/runtime` quando disponível. Para instalar o Node.js 24 só neste projeto, execute `npm.cmd install --prefix data/runtime node@24`.
+## Escolha o formato de importação
 
-## Importar e consultar
+| O arquivo contém | Escolha no formulário | O que fica no banco |
+| --- | --- | --- |
+| Exportação **Habilidades por aluno**, com percentuais em colunas como `9N1.5.A` | **Habilidades por aluno · somente agregados** | Médias liberadas por turma e habilidade. Os registros pessoais são descartados. |
+| Referência pseudonimizada, turma e notas por questão, como `Q01` e `B2Q01` | **Notas por questão · matriz SAEB** ou **mapeamento manual** | Resultados com referências pseudonimizadas para análises autorizadas. |
 
-Consulte a [definição dos macro-eixos e a correspondência dos gráficos com o SAIP](docs/macro-eixos.md).
+Informe escola, ano letivo, série e número da edição. Confira as inconsistências e a cobertura na prévia antes de confirmar. O [guia de habilidades agregadas](docs/importacao-habilidades.md) explica as regras de supressão e [o catálogo](docs/catalogo.md) detalha a numeração das questões por bloco.
 
-Se o CSV veio do relatório **Habilidades por aluno**, use o formato **Habilidades por aluno · somente agregados**. Esse fluxo salva resultados por turma e habilidade. [Guia e registro da alteração](docs/importacao-habilidades.md).
+## Experimente com dados fictícios
 
-Para arquivos de notas por questão, siga os passos abaixo.
+1. Selecione **Notas por questão · mapeamento manual**.
+2. Escolha uma escola de teste e uma edição livre. Anexe [notas.csv](examples/notas.csv) e cole o conteúdo de [mapa-exemplo.json](examples/mapa-exemplo.json) no campo de mapeamento.
+3. Confirme a carga. Na edição, o aproveitamento esperado é **58,89%** e a cobertura de Q03 é **2 de 3 registros**. [Cálculo detalhado](docs/regras.md#conferência-com-os-exemplos).
 
-1. Entre, abra **Importar notas** e escolha a escola, o período, a série e o número do simulado.
-2. Informe o valor máximo por questão e envie um CSV com turma e referência pseudonimizada estável. Para os oito simulados do 8º ano, selecione **SAEB · 8º ano · 1º a 8º simulado** e consulte **Matriz SAEB** para conferir os cabeçalhos. Notas são numéricas. O gabarito pode ser consultado na matriz.
-3. Revise a amostra e a cobertura. Ajuste o mapeamento se os cabeçalhos forem diferentes ou algumas questões tiverem outra escala. Confirme para gravar.
-4. Use **Visão geral** e **Evolução** para consultar os resultados e exportar PDF, Excel, CSV ou JSON. O **Histórico** reabre cargas salvas. Em **Configurações**, o administrador cria acessos restritos a uma escola e define quem pode consultar estudantes e coortes.
+<details>
+<summary>Ver uma página do relatório pedagógico com dados fictícios</summary>
 
-As questões Q01 e B2Q01 são exemplos de cabeçalhos reconhecidos. Nos primeiros três simulados, Q14 a Q26 representam o segundo bloco. O cabeçalho B2Q01 continua aceito como referência à primeira questão do segundo bloco. Nas demais edições o catálogo mantém a numeração original.
+<img src="docs/imagens/relatorio-exemplo.png" width="520" alt="Página de exemplo com evolução por macro-eixo, tabela de avaliações e gráfico de habilidades">
 
-## Reproduzir os dados fictícios
+</details>
 
-Importe [notas.csv](examples/notas.csv) com o modo **Mapeamento manual** e cole o conteúdo de [mapa-exemplo.json](examples/mapa-exemplo.json) no campo de mapeamento. Escolha uma escola de teste e uma edição ainda livre. Compare as médias com os [resultados esperados](docs/regras.md#conferência-com-os-exemplos).
+## Documentação
 
-Consulte a [arquitetura](docs/arquitetura.md) e a [procedência do catálogo](docs/catalogo.md). A organização funcional usa como referência o [SAIP na revisão 81f04b0](https://github.com/joseranieri/saip/tree/81f04b0f8f72025d378672fbdd8e34f7eb55f73f).
+| Guia | Conteúdo |
+| --- | --- |
+| [Documentação técnica](docs/documentacao-tecnica.md) | Mapa das telas, processamento, banco e relação com o SAIP |
+| [Arquitetura](docs/arquitetura.md) | Módulos, acesso e persistência |
+| [Operação](docs/operacao.md) | Configuração, testes, backup e restauração |
+| [Regras de avaliação](docs/regras.md) | Escalas, médias, faixas e cobertura |
+| [Macro-eixos](docs/macro-eixos.md) | Critérios de classificação e evolução |
+| [Release v1.0.0](docs/release-v1.0.0.md) | Escopo, verificação e geração dos pacotes |
+| [Registro no INPI](docs/registro-inpi.md) | Arquivo de guarda, hash e roteiro para o e-Software |
+
+A organização funcional tem como referência o [SAIP, revisão 81f04b0](https://github.com/joseranieri/saip/tree/81f04b0f8f72025d378672fbdd8e34f7eb55f73f).

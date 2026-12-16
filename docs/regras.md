@@ -2,6 +2,8 @@
 
 ## Contrato de importação
 
+Esta seção descreve o fluxo por questão. O formato **Habilidades por aluno** tem regras próprias para escalas, agregação e supressão. [Guia do fluxo agregado](importacao-habilidades.md).
+
 Cada carga representa uma edição de uma escola, ano letivo e ano escolar. Uma linha representa um estudante. A turma pertence à participação naquela edição e pode mudar. A rede deve gerar uma referência opaca e estável para cada estudante e guardar a correspondência fora do EduEvo. Sem essa referência, bloquear a carga individual. O SAIP remove identificadores e sua série agregada, por si só, não permite acompanhar a mesma pessoa.
 
 Aceitar UTF-8 com ou sem BOM e Latin-1, com vírgula, ponto e vírgula, tabulação ou barra vertical. Respeitar aspas e aceitar vírgula decimal quando o campo estiver delimitado corretamente. Remover espaços externos dos cabeçalhos, uniformizar caixa e substituir espaços internos por sublinhados. Rejeitar colisões após normalização.
