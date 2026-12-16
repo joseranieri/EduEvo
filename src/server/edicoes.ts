@@ -2,7 +2,9 @@ import { sql } from 'drizzle-orm';
 import { z } from 'zod';
 import { banco } from './banco';
 import type { Usuario } from './sessao';
-import { agrupar, desempenho, estatistica, faixa, media } from '@/modules/indicadores/calcular';
+import { agrupar, desempenho, estatistica, faixa, histograma, media } from '@/modules/indicadores/calcular';
+import { calcularMacroEixos, classificarDescritor } from '@/modules/matematica/macro-eixos';
+import { VERSAO_HABILIDADES, type TurmaAgregada } from '@/modules/importacao/habilidades';
 
 const opcional = z.string().trim().max(120).optional();
 const filterSchema = z.object({
@@ -40,8 +42,10 @@ function dadosEdicao(edicao: Edicao, filtro: Filtros, coorte?: Set<string>) {
   const porQuestao = agrupar(notas, (n) => n.questao);
   const questaoMap = new Map(questoes.map((q) => [q.questao, q]));
   const itens = questoes.map((q) => {
-    const stats = estatistica((porQuestao.get(q.questao) ?? []).map((n) => n.valor));
-    return { ...q, ...stats, percentual: stats.media === null ? null : 100 * stats.media / q.maximo, total: pessoas.length };
+    const valores = (porQuestao.get(q.questao) ?? []).map((n) => n.valor);
+    const stats = estatistica(valores);
+    return { ...q, ...stats, escala: q.maximo, histograma: valores.length ? histograma(valores, q.maximo) : [],
+      percentual: stats.media === null ? null : 100 * stats.media / q.maximo, total: pessoas.length };
   });
   const porPessoa = agrupar(notas, (n) => n.estudante_ref);
   const distribuicao = pessoas.map((p) => {
@@ -61,7 +65,28 @@ function dadosEdicao(edicao: Edicao, filtro: Filtros, coorte?: Set<string>) {
     });
     return { nome, estudantes: membros.length, ...desempenho(resultados) };
   });
-  return { edicao, itens, pessoas, turmas, distribuicao, ...desempenho(itens) };
+  return { edicao, itens, pessoas, turmas, distribuicao, participacoesAgregadas: 0, ...desempenho(itens) };
+}
+
+function dadosAgregados(edicao: Edicao, filtro: Filtros) {
+  const salvo = banco().orm.get<{ grupos: string }>(sql`SELECT grupos FROM habilidades_agregadas WHERE edicao=${edicao.id}`);
+  const grupos = (JSON.parse(salvo?.grupos ?? '[]') as TurmaAgregada[]).filter((grupo) => !filtro.turma || filtro.turma === grupo.turma);
+  const porCodigo = agrupar(grupos.flatMap((grupo) =>
+    grupo.habilidades.map((item) => ({ ...item, total: grupo.quantidade }))), (item) => item.codigo);
+  const itens = [...porCodigo].map(([codigo, valores]) => {
+    const n = valores.reduce((soma, item) => soma + item.validas, 0);
+    const percentual = valores.reduce((soma, item) => soma + item.media * item.validas, 0) / n;
+    const descritor = classificarDescritor(codigo);
+    return { ...estatistica([]), questao: codigo, habilidade: codigo, unidade: descritor?.unidade ?? null, descricao: null,
+      eixo_cognitivo: descritor?.macro.nome ?? null, histograma: [], escala: 100, media: percentual, percentual, n,
+      total: valores.reduce((soma, item) => soma + item.total, 0) };
+  });
+  const turmas = grupos.map((grupo) => ({
+    nome: grupo.turma, estudantes: grupo.quantidade,
+    ...desempenho(grupo.habilidades.map((item) => ({ habilidade: item.codigo, percentual: item.media }))),
+  }));
+  return { edicao, itens, pessoas: [], turmas, distribuicao: [],
+    participacoesAgregadas: grupos.reduce((soma, grupo) => soma + grupo.quantidade, 0), ...desempenho(itens) };
 }
 
 function porGrupo<T extends { percentual: number | null }>(rows: T[], key: (item: T) => string) {
@@ -74,13 +99,15 @@ function porGrupo<T extends { percentual: number | null }>(rows: T[], key: (item
 export function relatorio(user: Usuario, filtro: Filtros, visiveis = edicoesVisiveis(user)) {
   const privado = Boolean(filtro.estudante || filtro.coorte);
   if (privado && !user.individual) return null;
-  const lista = visiveis.filter((e) => (!filtro.escola || e.escola === filtro.escola)
+  const lista = visiveis.filter((e) => (!privado || e.versao_matriz !== VERSAO_HABILIDADES)
+    && (!filtro.escola || e.escola === filtro.escola)
     && (!filtro.ano || String(e.ano_letivo) === filtro.ano) && (!filtro.serie || String(e.ano_escolar) === filtro.serie));
   const coorteEdicao = filtro.coorte ? visiveis.find((item) => String(item.id) === filtro.coorte) : undefined;
-  if (filtro.coorte && !coorteEdicao) return null;
+  if (filtro.coorte && (!coorteEdicao || coorteEdicao.versao_matriz === VERSAO_HABILIDADES)) return null;
   const coorte = coorteEdicao ? new Set(banco().orm.all<{ estudante_ref: string }>(sql`SELECT estudante_ref FROM participacoes
     WHERE edicao=${coorteEdicao.id}`).map((p) => p.estudante_ref)) : undefined;
-  const serie = lista.map((edicao) => dadosEdicao(edicao, filtro, coorte));
+  const serie = lista.map((edicao) => edicao.versao_matriz === VERSAO_HABILIDADES
+    ? dadosAgregados(edicao, filtro) : dadosEdicao(edicao, filtro, coorte));
   const selecionadas = filtro.edicao ? serie.filter((row) => String(row.edicao.id) === filtro.edicao) : serie;
   const itens = selecionadas.flatMap((row) => row.itens.map((q) => ({ ...q, edicao: row.edicao.id })));
   const habilidades = porGrupo(itens.filter((item) => item.habilidade), (item) => item.habilidade!);
@@ -90,12 +117,15 @@ export function relatorio(user: Usuario, filtro: Filtros, visiveis = edicoesVisi
   const anteriores = new Map<string, number | null>();
   const evolucao = cronologica.map((row) => {
     const e = row.edicao;
-    const key = privado ? 'privado' : JSON.stringify([e.escola, e.ano_letivo, e.ano_escolar]);
+    const key = privado ? 'privado' : JSON.stringify([e.escola, e.ano_letivo, e.ano_escolar, e.versao_matriz === VERSAO_HABILIDADES]);
     const anterior = anteriores.get(key);
     anteriores.set(key, row.percentual);
     return { id: e.id, escola: e.escola, ano: e.ano_letivo, serie: e.ano_escolar, numero: e.numero,
+      grupo: privado ? 'Histórico selecionado' : [e.escola, e.ano_letivo, e.ano_escolar + 'º ano',
+        e.versao_matriz === VERSAO_HABILIDADES ? 'Habilidades agregadas' : 'Notas por questão'].join(' · '),
+      macroEixos: calcularMacroEixos(row.itens),
       nome: e.escola + ' · ' + e.ano_letivo + ' · ' + e.ano_escolar + 'º / S' + e.numero,
-      estudantes: row.pessoas.length, usados: row.usados, percentual: row.percentual, semMapa: row.semMapa,
+      estudantes: row.pessoas.length + row.participacoesAgregadas, usados: row.usados, percentual: row.percentual, semMapa: row.semMapa,
       variacao: anterior == null || row.percentual === null ? null : row.percentual - anterior };
   });
   const recorrentes = new Map<string, { id: number; nome: string; percentual: number }[]>();
@@ -113,9 +143,11 @@ export function relatorio(user: Usuario, filtro: Filtros, visiveis = edicoesVisi
   const bandas = selecionadas.flatMap((row) => row.distribuicao);
   const cobertura = esperadas ? validas / esperadas * 100 : null;
   return { filtro, selecionadas: selecionadas.map(({ edicao, percentual, turmas }) => ({ edicao, percentual, turmas })),
-    itens, habilidades, unidades, eixos, evolucao, recorrentes: [...recorrentes].filter(([, points]) => points.length > 1),
+    itens, habilidades, unidades, eixos, macroEixos: calcularMacroEixos(itens), evolucao,
+    recorrentes: [...recorrentes].filter(([, points]) => points.length > 1),
     validas, esperadas, cobertura, percentual: media(selecionadas.flatMap((row) => row.percentual === null ? [] : [row.percentual])),
     estudantes: new Set(selecionadas.flatMap((row) => row.pessoas.map((p) => p.estudante_ref))).size,
+    participacoesAgregadas: selecionadas.reduce((soma, row) => soma + row.participacoesAgregadas, 0),
     escolas: new Set(selecionadas.map((row) => row.edicao.escola)).size,
     turmas: new Set(selecionadas.flatMap((row) => row.turmas.map((t) => JSON.stringify([row.edicao.escola,row.edicao.ano_letivo,row.edicao.ano_escolar,t.nome])))).size,
     comparacoes: {
@@ -128,7 +160,11 @@ export function relatorio(user: Usuario, filtro: Filtros, visiveis = edicoesVisi
 }
 
 export function turmasVisiveis(user: Usuario) {
-  return banco().orm.all<{ turma: string }>(sql`SELECT DISTINCT p.turma FROM participacoes p JOIN edicoes e ON e.id=p.edicao
-    WHERE (${user.escola} IS NULL OR e.escola=${user.escola}) ORDER BY p.turma`).map((row) => row.turma);
+  return banco().orm.all<{ turma: string }>(sql`SELECT p.turma FROM participacoes p JOIN edicoes e ON e.id=p.edicao
+    WHERE (${user.escola} IS NULL OR e.escola=${user.escola})
+    UNION
+    SELECT json_extract(g.value, '$.turma') FROM habilidades_agregadas a JOIN edicoes e ON e.id=a.edicao
+      CROSS JOIN json_each(a.grupos) g WHERE (${user.escola} IS NULL OR e.escola=${user.escola})
+    ORDER BY turma`).map((row) => row.turma);
 }
 

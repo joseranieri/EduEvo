@@ -53,5 +53,13 @@ export function agrupar<T>(rows: T[], key: (row: T) => string) {
   return groups;
 }
 
+export function histograma(values: number[], maximo: number) {
+  const contagens = Array<number>(10).fill(0);
+  for (const valor of values) contagens[Math.min(9, Math.floor(valor / maximo * 10))]++;
+  return contagens.map((valor, i) => ({
+    nome: numero(maximo * i / 10) + '–' + numero(maximo * (i + 1) / 10), valor,
+  }));
+}
+
 export const numero = (value: number | null | undefined) => value == null ? '—' : new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 2 }).format(value);
 

@@ -1,6 +1,6 @@
 import Papa from 'papaparse';
 import ExcelJS from 'exceljs';
-import { PDFDocument, StandardFonts, rgb } from 'pdf-lib';
+import { gerarPdf } from './pdf';
 import type { relatorio } from '@/server/edicoes';
 import { numero } from '@/modules/indicadores/calcular';
 
@@ -17,10 +17,16 @@ function secoes(data: Dados): { nome: string; colunas: string[]; linhas: Celula[
       ['Recorte', data.filtro.estudante ? 'Individual' : data.filtro.coorte ? 'Coorte' : 'Agregado'],
       ...Object.entries(data.filtro).filter(([key, value]) => descricoes[key] && value).map(([key, value]) => [descricoes[key], value ?? null]),
       ['Aproveitamento (%)', data.percentual], ['Notas válidas', data.validas], ['Notas esperadas', data.esperadas],
+      ['Participações em cargas agregadas', data.participacoesAgregadas],
+      ...(data.participacoesAgregadas ? [['Metodologia das cargas agregadas',
+        'Médias de habilidades arredondadas por turma e ponderadas pelo número de respostas liberadas. A distribuição individual exclui essas cargas.']] : []),
       ['Metodologia', 'Média das questões mapeadas com notas válidas. Na ausência de mapeamento, entram todas as questões com notas. A média geral dá o mesmo peso a cada edição com dados. Variação em pontos percentuais.'],
     ] },
     { nome: 'Evolução', colunas: ['Escola','Ano letivo','Ano escolar','Edição','Estudantes','Questões usadas','Aproveitamento (%)','Variação (p.p.)'],
       linhas: data.evolucao.map((e) => [e.escola,e.ano,e.serie,e.numero,e.estudantes,e.usados,e.percentual,e.variacao]) },
+    { nome: 'Evolução dos macro-eixos', colunas: ['Avaliação', 'Macro-eixo', 'Habilidades com dados', 'Aproveitamento (%)'],
+      linhas: data.evolucao.flatMap((edicao) => edicao.macroEixos.map((eixo) =>
+        [edicao.nome, eixo.nome, eixo.habilidades, eixo.percentual])) },
     { nome: 'Turmas', colunas: ['Escola','Ano letivo','Edição','Turma','Estudantes','Aproveitamento (%)'],
       linhas: data.selecionadas.flatMap(({edicao, turmas}) => turmas.map((t) => [edicao.escola,edicao.ano_letivo,edicao.numero,t.nome,t.estudantes,t.percentual])) },
     ...([['Habilidades', data.habilidades], ['Unidades', data.unidades], ['Eixos cognitivos', data.eixos],
@@ -30,52 +36,9 @@ function secoes(data: Dados): { nome: string; colunas: string[]; linhas: Celula[
       linhas: data.recorrentes.flatMap(([codigo, points]) => points.map((p) => [codigo,p.nome,p.percentual])) },
     { nome: 'Distribuição', colunas: ['Faixa','Frequência absoluta','Frequência relativa (%)'],
       linhas: data.distribuicao.map((d) => [d.nome,d.quantidade,d.percentual]) },
-    { nome: 'Questões', colunas: ['Carga','Questão','Código','Nota máxima','Válidas','Esperadas','Aproveitamento (%)','Média','Mediana','Mínimo','Máximo','Amplitude','Variância','Desvio','Q1','Q3','P10','P90','Moda'],
-      linhas: data.itens.map((q) => [q.edicao,q.questao,q.habilidade,q.maximo,q.n,q.total,q.percentual,q.media,q.mediana,q.minimo,q.maximo,q.amplitude,q.variancia,q.desvio,q.q1,q.q3,q.p10,q.p90,q.modas.map(numero).join(', ')]) },
+    { nome: 'Questões e habilidades', colunas: ['Carga','Questão ou habilidade','Código','Nota máxima','Válidas','Esperadas','Aproveitamento (%)','Média','Mediana','Mínimo','Máximo','Amplitude','Variância','Desvio','Q1','Q3','P10','P90','Moda'],
+      linhas: data.itens.map((q) => [q.edicao,q.questao,q.habilidade,q.escala,q.n,q.total,q.percentual,q.media,q.mediana,q.minimo,q.maximo,q.amplitude,q.variancia,q.desvio,q.q1,q.q3,q.p10,q.p90,q.modas.map(numero).join(', ')]) },
   ];
-}
-
-async function gerarPdf(data: Dados) {
-  const document = await PDFDocument.create();
-  const fonte = await document.embedFont(StandardFonts.Helvetica);
-  const destaque = await document.embedFont(StandardFonts.HelveticaBold);
-  const ink = rgb(.09,.18,.17);
-  const green = rgb(.03,.4,.34);
-  let page = document.addPage([595,842]);
-  let y = 800;
-  function titulo() {
-    page.drawText('EduEvo  |  Relatório de Matemática', { x: 40, y, size: 17, font: destaque, color: green });
-    y -= 30;
-  }
-  function linha(value: string, bold = false) {
-    const font = bold ? destaque : fonte;
-    const safe = [...value].map((character) => {
-      try { font.encodeText(character); return character; } catch { return '?'; }
-    }).join('');
-    let rest = safe;
-    while (rest.length) {
-      let count = 1;
-      while (count < rest.length && font.widthOfTextAtSize(rest.slice(0, count + 1), 9) <= 515) count++;
-      if (count < rest.length) {
-        const space = rest.lastIndexOf(' ', count);
-        if (space > 0) count = space;
-      }
-      if (y < 45) { page = document.addPage([595,842]); y = 800; titulo(); }
-      page.drawText(rest.slice(0, count), { x: 40, y, size: 9, font, color: ink });
-      y -= 14;
-      rest = rest.slice(count).trimStart();
-    }
-  }
-  titulo();
-  for (const section of secoes(data)) {
-    if (!section.linhas.length) continue;
-    y -= 10;
-    linha(section.nome, true);
-    linha(section.colunas.join(' | '), true);
-    for (const row of section.linhas) linha(row.map((value) => typeof value === 'number' ? numero(value) : value ?? '-').join(' | '));
-  }
-  document.setTitle('EduEvo - Relatório de Matemática');
-  return document.save();
 }
 
 export async function exportar(data: Dados, formato: string) {

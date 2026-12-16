@@ -25,6 +25,12 @@ Se o Node.js do terminal for incompatível, os comandos do EduEvo usam a instala
 
 ## Importar e consultar
 
+Consulte a [definição dos macro-eixos e a correspondência dos gráficos com o SAIP](docs/macro-eixos.md).
+
+Se o CSV veio do relatório **Habilidades por aluno**, use o formato **Habilidades por aluno · somente agregados**. Esse fluxo salva resultados por turma e habilidade. [Guia e registro da alteração](docs/importacao-habilidades.md).
+
+Para arquivos de notas por questão, siga os passos abaixo.
+
 1. Entre, abra **Importar notas** e escolha a escola, o período, a série e o número do simulado.
 2. Informe o valor máximo por questão e envie um CSV com turma e referência pseudonimizada estável. Para os oito simulados do 8º ano, selecione **SAEB · 8º ano · 1º a 8º simulado** e consulte **Matriz SAEB** para conferir os cabeçalhos. Notas são numéricas. O gabarito pode ser consultado na matriz.
 3. Revise a amostra e a cobertura. Ajuste o mapeamento se os cabeçalhos forem diferentes ou algumas questões tiverem outra escala. Confirme para gravar.

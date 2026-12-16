@@ -7,11 +7,11 @@ export const metaSchema = z.object({
   ano_letivo: z.coerce.number().int().min(1900).max(2200),
   ano_escolar: z.coerce.number().int().min(1).max(9),
   numero: z.coerce.number().int().min(1).max(999),
-  maximo: z.coerce.number().positive().finite(),
-  colunaRef: z.string().trim().min(1).max(120),
-  colunaTurma: z.string().trim().min(1).max(120),
-  modo: z.enum(['catalogo', 'manual']),
-  mapa: z.string().max(40000),
+  maximo: z.coerce.number().positive().finite().default(1),
+  colunaRef: z.string().trim().min(1).max(120).default('estudante_ref'),
+  colunaTurma: z.string().trim().min(1).max(120).default('turma'),
+  modo: z.enum(['catalogo', 'manual', 'habilidades']),
+  mapa: z.string().max(40000).default(''),
 });
 export type Meta = z.infer<typeof metaSchema>;
 export type Questao = { questao: string; habilidade: string | null; unidade: string | null; descricao: string | null; maximo: number; eixo: string | null };
@@ -26,7 +26,7 @@ const mapaSchema = z.record(z.string(), z.object({
 const identificador = /(?:^|_)(nome|cpf|rg|matricula|prontuario|email|telefone|celular|endereco|nascimento|cns|sus)(?:_|$)/;
 export const normalizar = (text: string) => text.trim().normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/\s+/g, '_');
 
-function decodificar(bytes: Uint8Array) {
+export function decodificar(bytes: Uint8Array) {
   try {
     return new TextDecoder('utf-8', { fatal: true }).decode(bytes);
   } catch {
